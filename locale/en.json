@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Auto comments",
+    "description": "When writing code, automatically adds comments scaled to complexity and matched to the project's conventions."
+  }
+}
